@@ -1,17 +1,13 @@
 
-
 <!DOCTYPE html>
 <html lang="ta">
 <head>
 <link rel="manifest" href="./manifest.json">
 <meta name="theme-color" content="#1f6b3a">
 <link rel="apple-touch-icon" href="./icon-192.png">
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>SP FARMS | நாட்டுக்கோழி முட்டைகள்</title>
-
 <meta name="description" content="SP FARMS - நாட்டுக்கோழி மற்றும் முட்டைகள். MN பாளையம், திருவண்ணாமலை.">
 
 <style>
@@ -22,18 +18,15 @@
   --cream: #fbf8ef;
   --text: #24372c;
 }
-
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
-
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 85px;
 }
-
 body {
   font-family: system-ui, sans-serif;
   background: var(--cream);
@@ -41,24 +34,20 @@ body {
   width: 100%;
   overflow-x: hidden;
 }
-
 a {
   text-decoration: none;
   color: inherit;
 }
-
 img {
   max-width: 100%;
   display: block;
 }
-
 .container {
   width: min(1150px, 92%);
   margin: auto;
 }
 
 /* HEADER */
-
 header {
   background: var(--green);
   color: white;
@@ -67,7 +56,6 @@ header {
   z-index: 1000;
   box-shadow: 0 3px 15px #0002;
 }
-
 .navbar {
   min-height: 76px;
   display: flex;
@@ -75,34 +63,28 @@ header {
   justify-content: space-between;
   gap: 20px;
 }
-
 .logo {
   font-size: 27px;
   font-weight: 900;
   letter-spacing: 2px;
   white-space: nowrap;
 }
-
 .logo span {
   color: var(--gold);
 }
-
 .nav-links {
   display: flex;
   align-items: center;
   gap: 24px;
 }
-
 .nav-links a {
   font-size: 15px;
   font-weight: 600;
   color: white;
 }
-
 .nav-links a:hover {
   color: var(--gold);
 }
-
 .menu-btn {
   display: none;
   background: transparent;
@@ -115,7 +97,6 @@ header {
 }
 
 /* HERO */
-
 .hero {
   min-height: 620px;
   display: flex;
@@ -126,29 +107,24 @@ header {
     center/cover no-repeat;
   color: white;
 }
-
 .hero-content {
   max-width: 750px;
   padding: 90px 0;
 }
-
 .hero-tag {
   color: var(--gold);
   font-weight: 800;
   letter-spacing: 3px;
   margin-bottom: 20px;
 }
-
 .hero h1 {
   font-size: clamp(38px, 6vw, 68px);
   line-height: 1.25;
   margin-bottom: 22px;
 }
-
 .hero h1 span {
   color: var(--gold);
 }
-
 .hero p {
   font-size: 19px;
   line-height: 1.9;
@@ -156,7 +132,6 @@ header {
   color: #f1f1e8;
   margin-bottom: 30px;
 }
-
 .btn {
   display: inline-block;
   padding: 14px 25px;
@@ -165,71 +140,59 @@ header {
   margin: 5px 8px 5px 0;
   transition: .3s;
 }
-
 .btn-gold {
   background: var(--gold);
   color: var(--deep);
 }
-
 .btn-outline {
   border: 2px solid white;
   color: white;
 }
-
 .btn:hover {
   transform: translateY(-3px);
 }
 
 /* GENERAL SECTIONS */
-
 section {
   padding: 85px 0;
 }
-
 .section-heading {
   text-align: center;
   margin-bottom: 45px;
 }
-
 .section-heading small {
   color: #a47a25;
   font-weight: 800;
   letter-spacing: 2px;
 }
-
 .section-heading h2 {
   font-size: clamp(29px, 4vw, 42px);
   color: var(--green);
   margin: 12px 0;
 }
-
 .section-heading p {
   color: #68736a;
   line-height: 1.8;
 }
 
 /* ABOUT */
-
 .about-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 50px;
   align-items: center;
 }
-
 .about-img {
   height: 400px;
   width: 100%;
   object-fit: cover;
   border-radius: 18px;
 }
-
 .about-text h2 {
   font-size: 35px;
   color: var(--green);
   margin-bottom: 20px;
 }
-
 .about-text p {
   line-height: 2;
   margin-bottom: 15px;
@@ -237,48 +200,40 @@ section {
 }
 
 /* FEATURES */
-
 .features {
   background: var(--green);
   color: white;
 }
-
 .feature-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 25px;
 }
-
 .feature {
   padding: 30px 20px;
   text-align: center;
   border: 1px solid #ffffff30;
   border-radius: 15px;
 }
-
 .feature .icon {
   font-size: 42px;
   margin-bottom: 15px;
 }
-
 .feature h3 {
   color: var(--gold);
   margin-bottom: 12px;
 }
-
 .feature p {
   line-height: 1.8;
   color: #e2e9e1;
 }
 
 /* PRODUCTS */
-
 .product-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 25px;
 }
-
 .product-card {
   background: white;
   border-radius: 18px;
@@ -286,75 +241,62 @@ section {
   box-shadow: 0 8px 25px #0000000c;
   transition: .3s;
 }
-
 .product-card:hover {
   transform: translateY(-6px);
 }
-
 .product-card img {
   height: 230px;
   width: 100%;
   object-fit: cover;
 }
-
 .product-info {
   padding: 25px;
 }
-
 .product-info h3 {
   color: var(--green);
   font-size: 22px;
   margin-bottom: 12px;
 }
-
 .product-info p {
   color: #667168;
   line-height: 1.8;
   margin-bottom: 18px;
 }
-
 .product-info a {
   color: #96701e;
   font-weight: 800;
 }
 
 /* VEGETABLES */
-
 .vegetables {
   background: #edf2e8;
 }
-
 .veg-box {
   background: white;
   border-radius: 20px;
   padding: 40px 25px;
   text-align: center;
 }
-
 .veg-box .icon {
   font-size: 55px;
   margin-bottom: 15px;
 }
-
 .veg-box h3 {
   color: var(--green);
   font-size: 26px;
   margin-bottom: 12px;
 }
-
 .veg-box p {
   line-height: 1.9;
   color: #647064;
 }
 
 /* GALLERY */
-
 .gallery-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 15px;
 }
-
 .gallery-grid img {
   width: 100%;
   height: 250px;
@@ -363,64 +305,53 @@ section {
 }
 
 /* CONTACT */
-
 .contact {
   background: var(--deep);
   color: white;
 }
-
 .contact .section-heading h2 {
   color: white;
 }
-
 .contact-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
 }
-
 .contact-card {
   padding: 28px 15px;
   text-align: center;
   border: 1px solid #ffffff35;
   border-radius: 15px;
 }
-
 .contact-card .icon {
   font-size: 35px;
   margin-bottom: 12px;
 }
-
 .contact-card h3 {
   color: var(--gold);
   margin-bottom: 10px;
 }
-
 .contact-card p {
   line-height: 1.8;
 }
 
 /* FOOTER */
-
 footer {
   background: #031c14;
   color: #d9e2d9;
   text-align: center;
   padding: 30px 15px;
 }
-
 footer strong {
   color: var(--gold);
   font-size: 25px;
 }
-
 footer p {
   margin-top: 10px;
   line-height: 1.8;
 }
 
 /* WHATSAPP */
-
 .whatsapp {
   position: fixed;
   right: 20px;
@@ -435,13 +366,10 @@ footer p {
 }
 
 /* MOBILE */
-
 @media(max-width: 850px) {
-
   .menu-btn {
     display: block;
   }
-
   .nav-links {
     display: none;
     position: absolute;
@@ -454,87 +382,65 @@ footer p {
     align-items: flex-start;
     gap: 20px;
   }
-
   .nav-links.active {
     display: flex;
   }
-
   .about-grid {
     grid-template-columns: 1fr;
   }
-
   .product-grid {
     grid-template-columns: repeat(2, 1fr);
   }
-
   .feature-grid {
     grid-template-columns: 1fr;
   }
-
   .contact-grid {
     grid-template-columns: 1fr;
   }
-
 }
-
 @media(max-width: 550px) {
-
   section {
     padding: 60px 0;
   }
-
   .hero {
     min-height: 550px;
   }
-
   .hero-content {
     padding: 65px 0;
   }
-
   .hero p {
     font-size: 16px;
   }
-
   .product-grid {
     grid-template-columns: 1fr;
   }
-
   .gallery-grid {
     grid-template-columns: 1fr 1fr;
   }
-
   .gallery-grid img {
     height: 160px;
   }
-
   .about-img {
     height: 280px;
   }
-
   .logo {
     font-size: 22px;
   }
-
 }
-
 </style>
 </head>
 
 <body>
-
 <header>
   <div class="container navbar">
-
     <a class="logo" href="#home">
       SP <span>FARMS</span>
     </a>
-
     <button class="menu-btn"
       onclick="toggleMenu()"
       aria-label="Open navigation">
       ☰
     </button>
-
     <nav class="nav-links" id="navLinks">
       <a href="#home" onclick="closeMenu()">முகப்பு</a>
       <a href="#about" onclick="closeMenu()">எங்களைப் பற்றி</a>
@@ -543,136 +449,103 @@ footer p {
       <a href="#gallery" onclick="closeMenu()">Gallery</a>
       <a href="#contact" onclick="closeMenu()">தொடர்பு</a>
     </nav>
-
   </div>
 </header>
 
 <main>
-
 <!-- HOME -->
-
 <section class="hero" id="home">
   <div class="container">
     <div class="hero-content">
-
-      <div class="hero-tag">
-        WELCOME TO SP FARMS
-      </div>
-
+      <div class="hero-tag">WELCOME TO SP FARMS</div>
       <h1>
         இயற்கையின் நம்பிக்கை<br>
         <span>நாட்டுக்கோழி & முட்டைகள்</span>
       </h1>
-
       <p>
         SP FARMS-க்கு உங்களை அன்புடன் வரவேற்கிறோம்.
         நாட்டுக்கோழி வளர்ப்பு மற்றும் முட்டை விற்பனையில்
         எங்களுடைய பண்ணை பயணத்தை உங்களுடன் பகிர்கிறோம்.
       </p>
-
       <a href="#products" class="btn btn-gold">
         எங்கள் தயாரிப்புகள்
       </a>
-
       <a href="#contact" class="btn btn-outline">
         தொடர்புகொள்ளுங்கள்
       </a>
-
     </div>
   </div>
 </section>
 
 <!-- ABOUT -->
-
 <section id="about">
   <div class="container about-grid">
-
     <img class="about-img"
       src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=80"
       alt="SP Farms">
-
     <div class="about-text">
-
       <small>ABOUT SP FARMS</small>
-
       <h2>எங்களைப் பற்றி</h2>
-
       <p>
         SP FARMS என்பது திருவண்ணாமலை மாவட்டம்,
         MN பாளையத்தில் அமைந்துள்ள பண்ணை.
       </p>
-
       <p>
         நாட்டுக்கோழி வளர்ப்பு மற்றும் முட்டை விற்பனையை
         எங்களுடைய முக்கிய செயல்பாடாகக் கொண்டு
         செயல்பட்டு வருகிறோம்.
       </p>
-
       <p>
         வாடிக்கையாளர்களுடன் நேரடியான தொடர்பு,
         நம்பிக்கையான வணிகம் மற்றும் தரமான பராமரிப்பு
         ஆகியவற்றை எங்களுடைய நோக்கமாகக் கொண்டுள்ளோம்.
       </p>
-
       <a href="#contact" class="btn btn-gold">
         எங்களைத் தொடர்புகொள்ள
       </a>
-
     </div>
-
   </div>
 </section>
 
 <!-- FEATURES -->
-
 <section class="features">
   <div class="container">
-
     <div class="section-heading">
       <small>OUR VALUES</small>
       <h2 style="color:white">எங்களுடைய சிறப்பம்சங்கள்</h2>
     </div>
-
     <div class="feature-grid">
-
       <div class="feature">
         <div class="icon">🐓</div>
         <h3>நாட்டுக்கோழி வளர்ப்பு</h3>
         <p>நாட்டுக்கோழி வளர்ப்பில் கவனம் செலுத்தும் எங்கள் பண்ணை.</p>
       </div>
-
       <div class="feature">
         <div class="icon">🥚</div>
         <h3>முட்டை விற்பனை</h3>
         <p>நாட்டுக்கோழி முட்டைகள் பற்றிய விவரங்களுக்கு எங்களை அணுகுங்கள்.</p>
       </div>
-
       <div class="feature">
         <div class="icon">🌱</div>
         <h3>விவசாய எதிர்காலம்</h3>
         <p>எதிர்காலத்தில் புதிய விவசாய தயாரிப்புகளையும் இணைக்க உள்ளோம்.</p>
       </div>
-
     </div>
   </div>
 </section>
 
 <!-- PRODUCTS -->
-
 <section id="products">
   <div class="container">
-
     <div class="section-heading">
       <small>OUR PRODUCTS</small>
       <h2>எங்களுடைய தயாரிப்புகள்</h2>
       <p>எங்களுடைய தயாரிப்புகள் மற்றும் கிடைக்கும் விவரங்களுக்கு தொடர்புகொள்ளுங்கள்.</p>
     </div>
-
     <div class="product-grid">
-
       <div class="product-card">
         <img
-          src="https://images.unsplash.com/photo-1496274... "
+          src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=900&q=80"
           alt="நாட்டுக்கோழி">
         <div class="product-info">
           <h3>நாட்டுக்கோழிகள்</h3>
@@ -682,7 +555,6 @@ footer p {
           </a>
         </div>
       </div>
-
       <div class="product-card">
         <img
           src="https://images.unsplash.com/photo-1506976785307-8732e854ad03?auto=format&fit=crop&w=900&q=80"
@@ -695,7 +567,6 @@ footer p {
           </a>
         </div>
       </div>
-
       <div class="product-card">
         <img
           src="https://images.unsplash.com/photo-1493962853295-0fd70327578a?auto=format&fit=crop&w=900&q=80"
@@ -706,87 +577,66 @@ footer p {
           <a href="#gallery">புகைப்படங்கள் பார்க்க →</a>
         </div>
       </div>
-
     </div>
   </div>
 </section>
 
 <!-- VEGETABLES -->
-
 <section class="vegetables" id="vegetables">
   <div class="container">
-
     <div class="section-heading">
       <small>FUTURE AGRICULTURE</small>
       <h2>காய்கறிகள் & விவசாயம்</h2>
       <p>எதிர்காலத்தில் புதிய விவசாய தயாரிப்புகளை இங்கே இணைக்கலாம்.</p>
     </div>
-
     <div class="veg-box">
       <div class="icon">🥬 🥕 🍅</div>
-
       <h3>விரைவில் புதிய தயாரிப்புகள்</h3>
-
       <p>
         காய்கறிகள், விவசாய விளைபொருட்கள் மற்றும்
         புதிய பண்ணை தயாரிப்புகளை எதிர்காலத்தில்
         SP FARMS இணையதளத்தில் இணைக்க உள்ளோம்.
       </p>
-
     </div>
-
   </div>
 </section>
 
 <!-- GALLERY -->
-
 <section id="gallery">
   <div class="container">
-
     <div class="section-heading">
       <small>OUR GALLERY</small>
       <h2>பண்ணை புகைப்படங்கள்</h2>
       <p>எங்கள் பண்ணையின் புகைப்படங்களை இங்கே காணலாம்.</p>
     </div>
-
     <div class="gallery-grid">
-
       <img
         src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=700&q=80"
         alt="கோழிப்பண்ணை">
-
       <img
-        src="https://images.unsplash.com/photo-1496274... "
+        src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=700&q=80"
         alt="நாட்டுக்கோழி">
-
       <img
         src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=700&q=80"
         alt="பண்ணை">
-
     </div>
-
   </div>
 </section>
 
 <!-- CONTACT -->
-
 <section class="contact" id="contact">
   <div class="container">
-
     <div class="section-heading">
       <small>GET IN TOUCH</small>
       <h2>எங்களைத் தொடர்புகொள்ளுங்கள்</h2>
       <p>உங்கள் தேவைகள் மற்றும் விசாரணைகளுக்கு எங்களை அணுகலாம்.</p>
     </div>
-
     <div class="contact-grid">
-
       <div class="contact-card">
         <div class="icon">📍</div>
         <h3>முகவரி</h3>
         <p>MN பாளையம்,<br>திருவண்ணாமலை,<br>தமிழ்நாடு - 606802</p>
       </div>
-
       <div class="contact-card">
         <div class="icon">📞</div>
         <h3>தொலைபேசி</h3>
@@ -795,41 +645,30 @@ footer p {
           Call Now
         </a>
       </div>
-
       <div class="contact-card">
         <div class="icon">💬</div>
         <h3>WhatsApp</h3>
         <p>தயாரிப்பு விவரங்களுக்கு WhatsApp செய்யுங்கள்.</p>
-        <a href="https://wa.me/919655403212"
-           class="btn btn-gold">
+        <a href="https://wa.me/919655403212" class="btn btn-gold">
           WhatsApp
         </a>
       </div>
-
     </div>
   </div>
 </section>
-
 </main>
 
 <!-- FOOTER -->
-
 <footer>
   <div class="container">
-
     <strong>SP FARMS</strong>
-
     <p>நாட்டுக்கோழி வளர்ப்பு மற்றும் முட்டை விற்பனை</p>
-
     <p>MN பாளையம், திருவண்ணாமலை - 606802</p>
-
     <p>© 2026 SP FARMS. All Rights Reserved.</p>
-
   </div>
 </footer>
 
 <!-- FLOATING WHATSAPP -->
-
 <a class="whatsapp"
    href="https://wa.me/919655403212"
    target="_blank"
@@ -842,12 +681,23 @@ function toggleMenu() {
   document.getElementById("navLinks")
     .classList.toggle("active");
 }
-
 function closeMenu() {
   document.getElementById("navLinks")
     .classList.remove("active");
 }
-</script>
 
+/* PWA SERVICE WORKER */
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function() {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(function(registration) {
+        console.log("SP FARMS App ready:", registration.scope);
+      })
+      .catch(function(error) {
+        console.error("PWA registration failed:", error);
+      });
+  });
+}
+</script>
 </body>
 </html>
